@@ -28,7 +28,7 @@ Be sure to follow the templates for new issues and pull requests, when applicabl
 
 ## Contribution workflow
 
-This project uses npm, and should be run with Node.js on the latest available LTS version. Ensure you have them properly setup on your development environment before continuing.
+This project uses **Yarn** (v4), and should be run with Node.js on the latest available LTS version. Ensure you have them properly set up in your development environment before continuing. If you don't have Yarn, enable Corepack (included with Node.js): `corepack enable`.
 
 ### Opening an issue
 
@@ -71,13 +71,13 @@ Prior to making changes of your own, you'll want to make sure that the project i
 3a. Install the project dependencies
 
 ```shell
-npm i
+yarn
 ```
 
 3b. Build the project locally
 
 ```shell
-npm run build
+yarn build
 ```
 
 3c. Run the test suite
@@ -85,7 +85,7 @@ We recommend installing the [Jest VSCode extension](https://marketplace.visualst
 
 Navigating to this tab will allow you to use a convenient GUI to run all the tests. Alternatively, you can run the tests using the following command:
 ```shell
-npm run test
+yarn test
 ```
 
 If this all works as expected, you can move on. Otherwise, open an issue on Github with your environment setup.
@@ -106,7 +106,7 @@ More information on how `react-native-css-interop` works is coming soon.
 
 ### Make your changes
 
-Once you've made your changes and tested that it works locally, run the tests using `npm run test` in the root directory. You should also add a test to cover your own contribution, if relevant.
+Once you've made your changes and tested that it works locally, run the tests using `yarn test` in the root directory. You should also add a test to cover your own contribution, if relevant.
 
 ### Publishing a Release (Maintainers Only)
 
@@ -115,7 +115,7 @@ If you're a maintainer and need to publish a new version to npm, the project use
 To publish a new version:
 
 ```shell
-npm run release
+yarn release
 ```
 
 This will:
